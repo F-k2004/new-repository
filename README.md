@@ -1,6 +1,6 @@
 
 # weather_simulator.py
-import random
+import rando
 
 def simulate_weather():
     temperature = random.randint(-5, 40)  # دما بین -5 تا 40
