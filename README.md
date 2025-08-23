@@ -3,7 +3,7 @@
 import random
 
 def simulate_weather():
-    temperatur = random.randint(-5, 40)  # دما بین -5 تا 40
+    temperature = random.randint(-5, 40)  # دما بین -5 تا 40
     print(f"دمای فعلی: {temperature}°C")
 
     if temperature < 0:
